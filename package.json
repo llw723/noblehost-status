@@ -1,0 +1,1 @@
+{"description":"Astra NobleHost status service","main":"index.js","name":"astra-status","scripts":{"start":"node index.js"},"version":"1.0.0"}
